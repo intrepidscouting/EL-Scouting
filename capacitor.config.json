@@ -1,0 +1,12 @@
+{
+  "appId": "com.elscouting.app",
+  "appName": "elscouting",
+  "webDir": "dist",
+  "backgroundColor": "#0e0f2c",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#0e0f2c", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0e0f2c", "overlaysWebView": false }
+  }
+}

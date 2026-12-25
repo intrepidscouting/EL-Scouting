@@ -1,0 +1,794 @@
+[
+ {
+  "id": "first_touch",
+  "name": "First touch",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Control on receiving, touch away from pressure",
+  "one": "Ball bounces off, needs extra touches",
+  "five": "Kills any ball dead, sets up the next action",
+  "noun": "first touch",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding first touch; kills any ball instantly and uses the touch to move it away from pressure.",
+   "4": "Secure first touch that sets up the next action; rarely needs a second touch.",
+   "3": "Reliable touch on simple balls, less secure on fast or awkward passes.",
+   "2": "Touch often lets the ball run away, giving opponents time to close down.",
+   "1": "Heavy first touch; regularly loses the ball on receiving."
+  }
+ },
+ {
+  "id": "short_passing",
+  "name": "Short passing",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Accuracy and weight over 5-20 m",
+  "one": "Gives it away under little pressure",
+  "five": "Crisp, accurate, to the right foot",
+  "noun": "short passing",
+  "gk": false,
+  "lines": {
+   "5": "Excellent short passer; crisp, accurate and always played to the right foot, even under pressure.",
+   "4": "Reliable short passer who keeps the ball moving with good weight and accuracy.",
+   "3": "Completes the simple passes but accuracy drops when pressed.",
+   "2": "Inconsistent short passing; weight and accuracy often let the team down.",
+   "1": "Struggles to keep the ball; gives possession away even with simple passes."
+  }
+ },
+ {
+  "id": "long_passing",
+  "name": "Long passing",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Range, switches, balls over the top",
+  "one": "Can't hit it accurately past 30 m",
+  "five": "Lands it on a teammate from anywhere",
+  "noun": "range of passing",
+  "gk": false,
+  "lines": {
+   "5": "Exceptional range of passing; switches play and finds runners in behind from anywhere on the pitch.",
+   "4": "Good long passer who can switch play and hit runners accurately.",
+   "3": "Can hit a long pass when given time, but consistency over distance is limited.",
+   "2": "Long passes often overhit or easily intercepted.",
+   "1": "Unable to pass accurately over distance; long balls rarely find a teammate."
+  }
+ },
+ {
+  "id": "receiving",
+  "name": "Receiving under pressure",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Body shape, protecting the ball",
+  "one": "Turns into trouble, loses it when pressed",
+  "five": "Open to the pitch, escapes pressure calmly",
+  "noun": "ability to receive under pressure",
+  "gk": false,
+  "lines": {
+   "5": "Thrives under pressure; body shape always open and escapes tight areas with ease.",
+   "4": "Comfortable receiving with an opponent close; protects the ball and turns when possible.",
+   "3": "Handles moderate pressure but tends to play backwards when tightly marked.",
+   "2": "Uncomfortable when pressed; closed body shape often forces play backwards or into errors.",
+   "1": "Loses the ball regularly when pressed and avoids receiving in tight areas."
+  }
+ },
+ {
+  "id": "carrying",
+  "name": "Ball carrying / 1v1",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Running with the ball, beating a player",
+  "one": "Avoids carrying, loses 1v1s",
+  "five": "Drives through lines, beats players regularly",
+  "noun": "ball carrying",
+  "gk": false,
+  "lines": {
+   "5": "Dangerous ball carrier; drives through lines and beats opponents regularly in 1v1 situations.",
+   "4": "Confident carrying the ball forward and wins more 1v1s than loses.",
+   "3": "Can carry into space when it is given, but rarely beats a player directly.",
+   "2": "Reluctant to carry; tends to lose the ball when taking on opponents.",
+   "1": "Avoids running with the ball and loses almost every 1v1 attempt."
+  }
+ },
+ {
+  "id": "crossing",
+  "name": "Crossing",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Delivery from wide areas, variety",
+  "one": "Overhit, easily cleared",
+  "five": "Varied, accurate, creates chances",
+  "noun": "crossing",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding delivery; varied, accurate crosses that consistently create chances.",
+   "4": "Good crosser who finds teammates regularly from wide areas.",
+   "3": "Adequate crosses when given time; less accurate under pressure.",
+   "2": "Inconsistent delivery; crosses often overhit or cleared by the first defender.",
+   "1": "Poor crossing; rarely finds a teammate."
+  }
+ },
+ {
+  "id": "shooting",
+  "name": "Shooting / finishing",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Technique, power, placement",
+  "one": "Rarely hits the target",
+  "five": "Clinical with different finishes",
+  "noun": "finishing",
+  "gk": false,
+  "lines": {
+   "5": "Clinical finisher; strikes and places the ball well with a range of finishes.",
+   "4": "Good finisher who usually hits the target and takes chances well.",
+   "3": "Finishes the clear chances but lacks consistency from harder positions.",
+   "2": "Snatches at chances; accuracy and composure in front of goal are a concern.",
+   "1": "Rarely hits the target; poor technique when shooting."
+  }
+ },
+ {
+  "id": "weak_foot",
+  "name": "Weaker foot",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Comfort with the other foot",
+  "one": "Avoids it entirely",
+  "five": "Uses both feet without thinking",
+  "noun": "weaker foot",
+  "gk": false,
+  "lines": {
+   "5": "Genuinely two-footed; passes, crosses and shoots with either foot.",
+   "4": "Comfortable on the weaker foot for passing and can strike with it when needed.",
+   "3": "Uses the weaker foot for simple passes but avoids it under pressure.",
+   "2": "Clearly one-footed; often adjusts the body to avoid the weaker side.",
+   "1": "Will not use the weaker foot and is easily shown onto it by opponents."
+  }
+ },
+ {
+  "id": "vision",
+  "name": "Vision and creativity",
+  "phase": "In possession",
+  "corner": "Tactical",
+  "watch": "Seeing and choosing the forward option",
+  "one": "Always safe or sideways",
+  "five": "Finds passes others don't see",
+  "noun": "vision",
+  "gk": false,
+  "lines": {
+   "5": "Exceptional vision; sees and executes passes others don't, creating chances from nothing.",
+   "4": "Looks forward first and regularly finds the progressive or creative option.",
+   "3": "Sees the obvious option; occasional forward pass but plays mostly safe.",
+   "2": "Limited vision; misses free teammates and slows attacks down.",
+   "1": "Plays almost exclusively sideways or backwards; little creative contribution."
+  }
+ },
+ {
+  "id": "movement",
+  "name": "Off-ball movement",
+  "phase": "In possession",
+  "corner": "Tactical",
+  "watch": "Finding space, timing of runs",
+  "one": "Static, hides from the ball",
+  "five": "Always available, runs pull defenders",
+  "noun": "movement off the ball",
+  "gk": false,
+  "lines": {
+   "5": "Excellent movement; always finds space and times runs to pull defenders out of shape.",
+   "4": "Moves well to stay available and makes well-timed runs.",
+   "3": "Offers options when the ball is close but is static when it is far away.",
+   "2": "Often static; makes few runs and is easy to mark.",
+   "1": "Hides from the ball and offers teammates no options."
+  }
+ },
+ {
+  "id": "scanning",
+  "name": "Scanning and awareness",
+  "phase": "In possession",
+  "corner": "Tactical",
+  "watch": "Head checks before receiving",
+  "one": "Never looks, surprised by pressure",
+  "five": "Constantly scanning, knows the picture",
+  "noun": "awareness",
+  "gk": false,
+  "lines": {
+   "5": "Constantly scanning; always knows the picture before receiving.",
+   "4": "Checks shoulders regularly and is rarely surprised by pressure.",
+   "3": "Scans occasionally, mainly when there is time.",
+   "2": "Rarely scans and is often surprised by pressure from behind.",
+   "1": "Never checks surroundings; plays with the head down."
+  }
+ },
+ {
+  "id": "duels",
+  "name": "Ground duels and tackling",
+  "phase": "Out of possession",
+  "corner": "Technical",
+  "watch": "Timing, clean contact, staying on feet",
+  "one": "Dives in, loses most duels",
+  "five": "Wins duels cleanly and consistently",
+  "noun": "duelling",
+  "gk": false,
+  "lines": {
+   "5": "Dominant in ground duels; perfectly timed, clean tackles that win the ball without fouling.",
+   "4": "Strong in duels; stays on feet and wins the majority of challenges.",
+   "3": "Holds own in duels; wins and loses roughly equally, occasionally mistimed.",
+   "2": "Loses too many duels; dives in and can be beaten with a simple change of pace.",
+   "1": "Weak in duels; rash challenges, frequent fouls and easily beaten."
+  }
+ },
+ {
+  "id": "aerial",
+  "name": "Aerial duels and heading",
+  "phase": "Out of possession",
+  "corner": "Technical",
+  "watch": "Timing, leap, direction of headers",
+  "one": "Avoids or loses headers",
+  "five": "Dominant in the air at both ends",
+  "noun": "aerial ability",
+  "gk": false,
+  "lines": {
+   "5": "Dominant in the air at both ends; wins almost every header and directs it with purpose.",
+   "4": "Strong in the air with good timing; wins most aerial duels.",
+   "3": "Competes in the air and wins a fair share; direction of headers inconsistent.",
+   "2": "Struggles in aerial duels, especially against physical opponents.",
+   "1": "A clear weakness in the air; avoids or loses most headers."
+  }
+ },
+ {
+  "id": "def_positioning",
+  "name": "Defensive positioning",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Distances, cover, staying goal-side",
+  "one": "Often out of position, ball-watching",
+  "five": "Always in the right place, closes gaps early",
+  "noun": "defensive positioning",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding positional sense; always in the right place and closes gaps before they open.",
+   "4": "Good positioning; keeps distances, covers well and stays goal-side.",
+   "3": "Generally sound but occasionally drawn out of position.",
+   "2": "Often out of position; caught ball-watching or too far from the nearest teammate.",
+   "1": "Poor positional understanding; regularly leaves gaps that opponents exploit."
+  }
+ },
+ {
+  "id": "pressing",
+  "name": "Pressing",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Intensity, timing, angle of approach",
+  "one": "Jogs, presses alone or not at all",
+  "five": "Leads the press, forces errors",
+  "noun": "pressing",
+  "gk": false,
+  "lines": {
+   "5": "Leads the press; intense, well-timed and angled to cut off passing lanes, forcing errors.",
+   "4": "Presses with good intensity and timing and supports teammates' pressure.",
+   "3": "Joins the press with the team but lacks real intensity or timing.",
+   "2": "Inconsistent pressing; often late, alone or easily bypassed.",
+   "1": "Does not press and allows opponents time on the ball."
+  }
+ },
+ {
+  "id": "marking",
+  "name": "Marking and tracking",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Following runners, staying tight",
+  "one": "Loses their runner",
+  "five": "Never lets an opponent get free",
+  "noun": "marking",
+  "gk": false,
+  "lines": {
+   "5": "Tight, disciplined marker; never lets an opponent run free.",
+   "4": "Tracks runners well and stays close to direct opponents.",
+   "3": "Marks adequately but can lose runners on blind-side movements.",
+   "2": "Loses direct opponents too often, especially on runs in behind.",
+   "1": "Poor marking; opponents regularly get free."
+  }
+ },
+ {
+  "id": "reading",
+  "name": "Reading the game",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Anticipation, interceptions",
+  "one": "Reacts late to danger",
+  "five": "Sees it early, intercepts and prevents",
+  "noun": "reading of the game",
+  "gk": false,
+  "lines": {
+   "5": "Reads the game exceptionally; anticipates danger early and intercepts regularly.",
+   "4": "Good anticipation; often first to loose balls and steps in to intercept.",
+   "3": "Reads obvious situations but can react late to quick play.",
+   "2": "Reacts rather than anticipates; often a step behind the play.",
+   "1": "Poor reading of the game; repeatedly surprised by passes and runs."
+  }
+ },
+ {
+  "id": "trans_win",
+  "name": "Reaction after winning the ball",
+  "phase": "Transitions",
+  "corner": "Tactical",
+  "watch": "Speed of the first forward action or run",
+  "one": "Slow, holds or goes backwards",
+  "five": "Immediately attacks the space",
+  "noun": "reactions after winning the ball",
+  "gk": false,
+  "lines": {
+   "5": "Instantly switches to attack; the first action after a regain is forward and decisive.",
+   "4": "Quick to look forward after a regain and supports counters with runs.",
+   "3": "Reacts adequately but sometimes slows the transition with extra touches.",
+   "2": "Slow to switch on when the team wins the ball; transitions stall around this player.",
+   "1": "Holds or plays backwards after a regain; counter-attacking chances are lost."
+  }
+ },
+ {
+  "id": "trans_lose",
+  "name": "Reaction after losing the ball",
+  "phase": "Transitions",
+  "corner": "Tactical",
+  "watch": "Counter-press or recovery run",
+  "one": "Stops, complains, walks back",
+  "five": "Instantly presses or sprints back",
+  "noun": "reactions after losing the ball",
+  "gk": false,
+  "lines": {
+   "5": "Immediate counter-press or recovery sprint every time possession is lost.",
+   "4": "Reacts quickly to losses, usually pressing or recovering straight away.",
+   "3": "Reacts after a moment's delay; the effort is there but not instant.",
+   "2": "Slow to react to losses; sometimes stops or complains before recovering.",
+   "1": "Walks back or switches off after losing the ball."
+  }
+ },
+ {
+  "id": "discipline",
+  "name": "Positional discipline",
+  "phase": "General",
+  "corner": "Tactical",
+  "watch": "Understands and keeps the role the team needs",
+  "one": "Wanders, leaves gaps",
+  "five": "Always where the system needs them",
+  "noun": "positional discipline",
+  "gk": false,
+  "lines": {
+   "5": "Excellent understanding of the role; always where the system needs this player.",
+   "4": "Understands the role well and holds position when required.",
+   "3": "Generally follows the role but sometimes drifts out of position.",
+   "2": "Drifts from the role regularly, leaving the team unbalanced.",
+   "1": "Little understanding of the role; repeatedly out of the team's structure."
+  }
+ },
+ {
+  "id": "flexibility",
+  "name": "Tactical flexibility",
+  "phase": "General",
+  "corner": "Tactical",
+  "watch": "Adapts to a new role, shape or game plan",
+  "one": "Lost when the shape changes",
+  "five": "Equally effective in different roles",
+  "noun": "tactical flexibility",
+  "gk": false,
+  "lines": {
+   "5": "Highly adaptable; adjusts instantly to a new role, shape or game plan.",
+   "4": "Adapts well to changes in role or system during a match.",
+   "3": "Can adapt with time but is most effective in one role.",
+   "2": "Struggles when asked to change role or system.",
+   "1": "Unable to adapt; effective only in one fixed role."
+  }
+ },
+ {
+  "id": "acceleration",
+  "name": "Acceleration",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "First 5-10 m from standing or jogging",
+  "one": "Beaten to every first step",
+  "five": "Explosive, gains a yard instantly",
+  "noun": "acceleration",
+  "gk": false,
+  "lines": {
+   "5": "Explosive acceleration; gains a yard instantly over the first steps.",
+   "4": "Quick off the mark and usually wins short races.",
+   "3": "Average acceleration for the level.",
+   "2": "Slow over the first few metres and beaten to loose balls.",
+   "1": "Very slow to accelerate; consistently beaten to the first step."
+  }
+ },
+ {
+  "id": "top_speed",
+  "name": "Top speed",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Speed over 30 m+ in open space",
+  "one": "Caught from behind",
+  "five": "Outruns everyone on the pitch",
+  "noun": "pace over distance",
+  "gk": false,
+  "lines": {
+   "5": "Exceptional top speed; outruns opponents in open space.",
+   "4": "Quick over distance and rarely caught.",
+   "3": "Average top speed for the level.",
+   "2": "Lacks pace over distance and can be exposed in open space.",
+   "1": "Clearly slower than opponents; a major limitation."
+  }
+ },
+ {
+  "id": "stamina",
+  "name": "Stamina / endurance",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Output in the last 20 minutes",
+  "one": "Fades early, stops running",
+  "five": "Same intensity at 90 minutes",
+  "noun": "stamina",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding endurance; the same intensity at 90 minutes as at kick-off.",
+   "4": "Good stamina; keeps a high work rate for most of the match.",
+   "3": "Adequate stamina; output drops slightly late in the game.",
+   "2": "Tires noticeably in the final 20 minutes.",
+   "1": "Fades early and struggles to last the match."
+  }
+ },
+ {
+  "id": "repeat_sprints",
+  "name": "Repeated sprints",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Recovery between high-intensity efforts",
+  "one": "Needs long breaks after a sprint",
+  "five": "Sprints again and again",
+  "noun": "ability to repeat sprints",
+  "gk": false,
+  "lines": {
+   "5": "Repeats high-intensity sprints again and again with little recovery.",
+   "4": "Recovers quickly between sprints and can repeat efforts.",
+   "3": "Repeats sprints but needs short recovery periods.",
+   "2": "Needs long recovery after a sprint; fewer efforts as the game goes on.",
+   "1": "Cannot repeat high-intensity efforts."
+  }
+ },
+ {
+  "id": "strength",
+  "name": "Strength",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Holding off and winning contact",
+  "one": "Pushed off the ball easily",
+  "five": "Wins physical battles, shields well",
+  "noun": "strength",
+  "gk": false,
+  "lines": {
+   "5": "Very strong; dominates physical contests and shields the ball superbly.",
+   "4": "Strong in contact; holds off opponents and wins physical battles.",
+   "3": "Holds own physically against similar opponents.",
+   "2": "Lightweight; pushed off the ball by stronger opponents.",
+   "1": "Physically overpowered in most contests."
+  }
+ },
+ {
+  "id": "agility",
+  "name": "Agility / change of direction",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Turning, cutting, reacting",
+  "one": "Heavy, slow to turn",
+  "five": "Sharp, changes direction at speed",
+  "noun": "agility",
+  "gk": false,
+  "lines": {
+   "5": "Exceptionally agile; changes direction sharply at full speed.",
+   "4": "Agile and quick to turn.",
+   "3": "Average agility; turns adequately.",
+   "2": "Heavy-footed and slow to change direction.",
+   "1": "Very poor agility; easily turned by opponents."
+  }
+ },
+ {
+  "id": "balance",
+  "name": "Balance and coordination",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Staying upright under contact, body control",
+  "one": "Falls easily, clumsy",
+  "five": "Stays on feet, controlled movement",
+  "noun": "balance",
+  "gk": false,
+  "lines": {
+   "5": "Excellent balance; stays on feet under heavy contact with full body control.",
+   "4": "Good balance and difficult to knock over.",
+   "3": "Adequate balance and coordination.",
+   "2": "Loses balance under contact and can look clumsy.",
+   "1": "Poor balance; regularly falls or loses control of movement."
+  }
+ },
+ {
+  "id": "jumping",
+  "name": "Jumping / aerial power",
+  "phase": "General",
+  "corner": "Physical",
+  "watch": "Height and timing of the leap",
+  "one": "Gets little height",
+  "five": "Outjumps taller players",
+  "noun": "spring",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding leap; outjumps taller opponents with excellent timing.",
+   "4": "Good spring and timing in the air.",
+   "3": "Average jumping ability.",
+   "2": "Gets little height and struggles to compete in the air.",
+   "1": "Very limited leap."
+  }
+ },
+ {
+  "id": "decision",
+  "name": "Decision-making",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Right choice at the right time",
+  "one": "Repeated poor choices",
+  "five": "Almost always picks the best option",
+  "noun": "decision-making",
+  "gk": false,
+  "lines": {
+   "5": "Outstanding decision-maker; almost always chooses the best option at the right moment.",
+   "4": "Makes good decisions consistently, including under pressure.",
+   "3": "Makes sensible decisions in simple situations, less so under pressure.",
+   "2": "Inconsistent decision-making; often picks the wrong option or acts too late.",
+   "1": "Poor decision-making; repeatedly makes the wrong choice."
+  }
+ },
+ {
+  "id": "composure",
+  "name": "Composure",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Calm under pressure and in big moments",
+  "one": "Panics, rushes",
+  "five": "Ice-cold in tight spaces",
+  "noun": "composure",
+  "gk": false,
+  "lines": {
+   "5": "Ice-cold under pressure; calm in tight spaces and decisive moments.",
+   "4": "Composed in most situations, including high-pressure moments.",
+   "3": "Generally calm but can rush in high-pressure moments.",
+   "2": "Often rushed and anxious under pressure.",
+   "1": "Panics under pressure and makes avoidable errors."
+  }
+ },
+ {
+  "id": "work_rate",
+  "name": "Work rate",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Effort with and without the ball",
+  "one": "Picks and chooses when to work",
+  "five": "Never stops working for the team",
+  "noun": "work rate",
+  "gk": false,
+  "lines": {
+   "5": "Tireless worker; contributes relentlessly with and without the ball.",
+   "4": "Hard-working; consistently puts in the effort for the team.",
+   "3": "Works when required but picks moments.",
+   "2": "Inconsistent effort; switches off when not directly involved.",
+   "1": "Low work rate; contributes little without the ball."
+  }
+ },
+ {
+  "id": "concentration",
+  "name": "Concentration",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Focus across the full match",
+  "one": "Switches off, costly lapses",
+  "five": "Focused for 90 minutes",
+  "noun": "concentration",
+  "gk": false,
+  "lines": {
+   "5": "Fully focused for 90 minutes; never switches off.",
+   "4": "Concentrates well, with rare lapses.",
+   "3": "Mostly focused but has occasional lapses.",
+   "2": "Lapses in concentration lead to mistakes.",
+   "1": "Frequently switches off, with costly errors."
+  }
+ },
+ {
+  "id": "leadership",
+  "name": "Leadership and communication",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Talking, organising, lifting others",
+  "one": "Silent, isolated",
+  "five": "Organises and drives the team",
+  "noun": "leadership",
+  "gk": false,
+  "lines": {
+   "5": "Natural leader; organises, communicates constantly and lifts those around them.",
+   "4": "Vocal and organises teammates.",
+   "3": "Communicates when needed but does not lead.",
+   "2": "Quiet and rarely communicates.",
+   "1": "Silent and isolated; no influence on teammates."
+  }
+ },
+ {
+  "id": "attitude",
+  "name": "Attitude and resilience",
+  "phase": "General",
+  "corner": "Mental",
+  "watch": "Reaction to mistakes, body language, respect",
+  "one": "Sulks, argues, gives up",
+  "five": "Positive, bounces back, coachable",
+  "noun": "attitude",
+  "gk": false,
+  "lines": {
+   "5": "Exemplary attitude; positive, resilient and responds strongly to setbacks.",
+   "4": "Good attitude; bounces back from mistakes and respects teammates and officials.",
+   "3": "Generally positive but can be affected by setbacks.",
+   "2": "Negative body language; frustration affects performance.",
+   "1": "Poor attitude; sulks, argues and gives up when things go wrong."
+  }
+ },
+ {
+  "id": "gk_shot_stopping",
+  "name": "Shot stopping",
+  "phase": "Out of possession",
+  "corner": "Technical",
+  "watch": "Reflexes, getting hands to shots",
+  "one": "Beaten by routine shots",
+  "five": "Makes saves others wouldn't",
+  "noun": "shot-stopping",
+  "gk": true,
+  "lines": {
+   "5": "Outstanding shot-stopper; reflexes and positioning produce saves others would not make.",
+   "4": "Reliable shot-stopper; saves what should be saved and some more.",
+   "3": "Saves routine shots; less reliable on difficult ones.",
+   "2": "Concedes saveable goals; reactions or positioning let the team down.",
+   "1": "Poor shot-stopping; beaten by routine shots."
+  }
+ },
+ {
+  "id": "gk_handling",
+  "name": "Handling",
+  "phase": "Out of possession",
+  "corner": "Technical",
+  "watch": "Holding shots and crosses cleanly",
+  "one": "Spills and fumbles",
+  "five": "Holds almost everything",
+  "noun": "handling",
+  "gk": true,
+  "lines": {
+   "5": "Secure hands; holds almost everything and rarely spills.",
+   "4": "Good handling; rarely gives up rebounds.",
+   "3": "Handles routine balls comfortably but spills occasionally.",
+   "2": "Often parries into danger or spills shots.",
+   "1": "Unreliable handling; frequent spills and fumbles."
+  }
+ },
+ {
+  "id": "gk_footwork",
+  "name": "Diving / footwork",
+  "phase": "Out of possession",
+  "corner": "Technical",
+  "watch": "Set position, movement across goal",
+  "one": "Unset, slow across goal",
+  "five": "Always set, covers the goal quickly",
+  "noun": "footwork",
+  "gk": true,
+  "lines": {
+   "5": "Excellent footwork and diving technique; always set and covers the goal quickly.",
+   "4": "Good set position and efficient movement across the goal.",
+   "3": "Adequate footwork; occasionally caught moving or unset.",
+   "2": "Slow across the goal and often unset when the shot comes.",
+   "1": "Poor footwork and diving technique; regularly out of position for shots."
+  }
+ },
+ {
+  "id": "gk_command",
+  "name": "Command of the box",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Claiming crosses, dominating the box",
+  "one": "Avoids or misjudges crosses",
+  "five": "Claims everything decisively",
+  "noun": "command of the box",
+  "gk": true,
+  "lines": {
+   "5": "Dominates the box; claims crosses confidently and decisively.",
+   "4": "Comes for crosses well and usually claims or punches clear.",
+   "3": "Deals with routine crosses but stays on the line when the box is crowded.",
+   "2": "Hesitant on crosses; indecision causes problems.",
+   "1": "Avoids crosses or misjudges them regularly."
+  }
+ },
+ {
+  "id": "gk_sweeping",
+  "name": "Sweeping",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Reading balls in behind",
+  "one": "Stays on the line",
+  "five": "Clears danger early off the line",
+  "noun": "sweeping",
+  "gk": true,
+  "lines": {
+   "5": "Excellent sweeper; reads balls in behind early and clears confidently.",
+   "4": "Comes off the line well to deal with through balls.",
+   "3": "Sweeps when it is obvious but can be late.",
+   "2": "Reluctant to leave the line and slow to react to balls in behind.",
+   "1": "Does not sweep; the space behind the defence is left exposed."
+  }
+ },
+ {
+  "id": "gk_position",
+  "name": "Starting position",
+  "phase": "Out of possession",
+  "corner": "Tactical",
+  "watch": "Angles, depth, position for shots",
+  "one": "Regularly out of position",
+  "five": "Narrows every angle",
+  "noun": "starting positions",
+  "gk": true,
+  "lines": {
+   "5": "Ideal starting position in every situation; narrows angles perfectly.",
+   "4": "Good positioning; rarely caught out.",
+   "3": "Generally sound; occasionally too deep or too far off the line.",
+   "2": "Often poorly positioned and caught out by shots or lobs.",
+   "1": "Poor positional sense; regularly out of position."
+  }
+ },
+ {
+  "id": "gk_organising",
+  "name": "Organising the defence",
+  "phase": "Out of possession",
+  "corner": "Mental",
+  "watch": "Communication with the defence",
+  "one": "Silent",
+  "five": "Commands the back line",
+  "noun": "organisation of the defence",
+  "gk": true,
+  "lines": {
+   "5": "Commands the defence; constant, clear communication and organisation.",
+   "4": "Organises well and communicates regularly.",
+   "3": "Communicates at set pieces and obvious moments.",
+   "2": "Quiet; little organisation of the defence.",
+   "1": "Silent; no organisation of those in front."
+  }
+ },
+ {
+  "id": "gk_dist_hands",
+  "name": "Distribution with hands",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Throws and rolls",
+  "one": "Slow, inaccurate",
+  "five": "Fast, accurate, starts attacks",
+  "noun": "distribution by hand",
+  "gk": true,
+  "lines": {
+   "5": "Fast, accurate throws and rolls that start attacks.",
+   "4": "Good distribution by hand; quick and accurate.",
+   "3": "Adequate hand distribution; safe rather than progressive.",
+   "2": "Slow or inaccurate with the hands.",
+   "1": "Poor hand distribution; often gives possession away."
+  }
+ },
+ {
+  "id": "gk_dist_feet",
+  "name": "Distribution with feet",
+  "phase": "In possession",
+  "corner": "Technical",
+  "watch": "Passing and kicking under pressure",
+  "one": "A liability in build-up",
+  "five": "Accurate short and long, calm",
+  "noun": "distribution with the feet",
+  "gk": true,
+  "lines": {
+   "5": "Excellent with the feet; accurate short and long and calm under pressure.",
+   "4": "Comfortable with the ball at feet; finds teammates short and long.",
+   "3": "Safe with simple passes; struggles under pressure or over distance.",
+   "2": "Uncomfortable with the feet; often kicks long under pressure.",
+   "1": "Poor with the feet; a liability in build-up."
+  }
+ }
+]
