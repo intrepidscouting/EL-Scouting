@@ -6,20 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "app:sync": "vite build && cap sync",
-    "app:android": "vite build && cap sync android && cap open android",
-    "app:ios": "vite build && cap sync ios && cap open ios",
-    "app:icons": "capacitor-assets generate --android --ios --iconBackgroundColor '#0e0f2c' --iconBackgroundColorDark '#0e0f2c' --splashBackgroundColor '#0e0f2c' --splashBackgroundColorDark '#0e0f2c'"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@capacitor/android": "6.1.2",
-    "@capacitor/core": "6.1.2",
-    "@capacitor/filesystem": "6.0.1",
-    "@capacitor/ios": "6.1.2",
-    "@capacitor/share": "6.0.2",
-    "@capacitor/splash-screen": "6.0.2",
-    "@capacitor/status-bar": "6.0.1",
     "@fontsource/barlow": "5.0.13",
     "@fontsource/barlow-condensed": "5.0.13",
     "@supabase/supabase-js": "2.45.4",
@@ -28,10 +17,8 @@
     "react-router-dom": "6.28.0"
   },
   "devDependencies": {
-    "@capacitor/assets": "3.0.5",
-    "@capacitor/cli": "6.1.2",
-    "@vitejs/plugin-react": "4.3.3",
-    "vite": "5.4.10",
-    "vite-plugin-pwa": "0.20.5"
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "6.4.6",
+    "vite-plugin-pwa": "1.0.3"
   }
 }
